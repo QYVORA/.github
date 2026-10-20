@@ -32,7 +32,7 @@ A shared security platform: every tool ships a live interactive terminal (<code>
       <a href="https://github.com/QYVORA/qyvora-anansi">
         <img src="../assets/tools/anansi.webp" height="110" alt="Anansi" /><br />
         <b>Anansi</b><br />
-        <sub>Attack surface reconnaissance CLI — subdomain discovery, TLS/header/path auditing, tech-stack detection, takeover, and OSINT.</sub><br />
+        <sub>Web application penetration testing CLI — discovery, TLS/header/path auditing, tech-stack detection, takeover, exploit-chain analysis.</sub><br />
         <sub><code>qyvora-anansi</code> ↗</sub>
       </a>
     </td>
@@ -50,7 +50,7 @@ A shared security platform: every tool ships a live interactive terminal (<code>
       <a href="https://github.com/QYVORA/qyvora-toha3ee">
         <img src="../assets/tools/toha3ee.webp" height="110" alt="TOHA3EE" /><br />
         <b>TOHA3EE</b><br />
-        <sub>Modular network security framework — MITM, wireless, switch, auth, web, enumeration, and OSINT modules.</sub><br />
+        <sub>Network security assessment framework — recon, enumeration, OSINT, MITM, wireless, switch, auth, web, post-exploitation.</sub><br />
         <sub><code>qyvora-toha3ee</code> ↗</sub>
       </a>
     </td>
