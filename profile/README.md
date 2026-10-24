@@ -30,37 +30,37 @@ A shared security platform: every tool ships a live interactive terminal (<code>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-anansi">
-        <img src="../assets/tools/anansi.webp" height="110" alt="Anansi" /><br />
-        <b>Anansi</b><br />
-        <sub>Web application penetration testing CLI — discovery, TLS/header/path auditing, tech-stack detection, takeover, exploit-chain analysis.</sub><br />
-        <sub><code>qyvora-anansi</code> ↗</sub>
+        <img src="../assets/tools/anansi.webp" width="120" alt="Anansi logo" /><br />
+        <b>Anansi</b>
       </a>
+      <p>Web application penetration testing CLI — discovery, TLS/header/path auditing, tech-stack detection, takeover, exploit-chain analysis.</p>
+      <code>qyvora-anansi</code>
     </td>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-nzinga">
-        <img src="../assets/tools/nzinga.webp" height="110" alt="Nzinga" /><br />
-        <b>Nzinga</b><br />
-        <sub>Open-source intelligence CLI — multi-source collection, correlation, evidence-backed findings, and reports.</sub><br />
-        <sub><code>qyvora-nzinga</code> ↗</sub>
+        <img src="../assets/tools/nzinga.webp" width="120" alt="Nzinga logo" /><br />
+        <b>Nzinga</b>
       </a>
+      <p>Open-source intelligence CLI — multi-source collection, correlation, evidence-backed findings, and reports.</p>
+      <code>qyvora-nzinga</code>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-toha3ee">
-        <img src="../assets/tools/toha3ee.webp" height="110" alt="TOHA3EE" /><br />
-        <b>TOHA3EE</b><br />
-        <sub>Network security assessment framework — recon, enumeration, OSINT, MITM, wireless, switch, auth, web, post-exploitation.</sub><br />
-        <sub><code>qyvora-toha3ee</code> ↗</sub>
+        <img src="../assets/tools/toha3ee.webp" width="120" alt="TOHA3EE logo" /><br />
+        <b>TOHA3EE</b>
       </a>
+      <p>Network security assessment framework — recon, enumeration, OSINT, MITM, wireless, switch, auth, web, post-exploitation.</p>
+      <code>qyvora-toha3ee</code>
     </td>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-mansa">
-        <img src="../assets/tools/mansa.webp" height="110" alt="Mansa" /><br />
-        <b>Mansa</b><br />
-        <sub>Authorized wireless security assessment — WLAN discovery, enumeration, MITM-range analysis, deterministic rules, and transparent risk scoring.</sub><br />
-        <sub><code>qyvora-mansa</code> ↗</sub>
+        <img src="../assets/tools/mansa.webp" width="120" alt="Mansa logo" /><br />
+        <b>Mansa</b>
       </a>
+      <p>Authorized wireless security assessment — WLAN discovery, enumeration, MITM-range analysis, deterministic rules, and transparent risk scoring.</p>
+      <code>qyvora-mansa</code>
     </td>
   </tr>
 </table>
@@ -71,29 +71,29 @@ A shared security platform: every tool ships a live interactive terminal (<code>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-aksum">
-        <img src="../assets/tools/aksum.webp" height="110" alt="Aksum" /><br />
-        <b>Aksum</b><br />
-        <sub>Static binary analysis platform — hardening checks, disassembly, dataflow, and attack-surface aggregation.</sub><br />
-        <sub><code>qyvora-aksum</code> ↗</sub>
+        <img src="../assets/tools/aksum.webp" width="120" alt="Aksum logo" /><br />
+        <b>Aksum</b>
       </a>
+      <p>Static binary analysis platform — hardening checks, disassembly, dataflow, and attack-surface aggregation.</p>
+      <code>qyvora-aksum</code>
     </td>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-sekhmet">
-        <img src="../assets/tools/sekhmet.webp" height="110" alt="Sekhmet" /><br />
-        <b>Sekhmet</b><br />
-        <sub>Baseline-aware fuzzing framework — mutation, crash classification, deduplication, minimization, and coverage feedback.</sub><br />
-        <sub><code>qyvora-sekhmet</code> ↗</sub>
+        <img src="../assets/tools/sekhmet.webp" width="120" alt="Sekhmet logo" /><br />
+        <b>Sekhmet</b>
       </a>
+      <p>Baseline-aware fuzzing framework — mutation, crash classification, deduplication, minimization, and coverage feedback.</p>
+      <code>qyvora-sekhmet</code>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-kush">
-        <img src="../assets/tools/kush.webp" height="110" alt="Kush" /><br />
-        <b>Kush</b><br />
-        <sub>Malware sample analysis — hashes, metadata, static posture, strings, network indicators, IOC extraction, and threat classification. Samples are never executed.</sub><br />
-        <sub><code>qyvora-kush</code> ↗</sub>
+        <img src="../assets/tools/kush.webp" width="120" alt="Kush logo" /><br />
+        <b>Kush</b>
       </a>
+      <p>Malware sample analysis — hashes, metadata, static posture, strings, network indicators, IOC extraction, and threat classification. Samples are never executed.</p>
+      <code>qyvora-kush</code>
     </td>
     <td></td>
   </tr>
@@ -105,47 +105,47 @@ A shared security platform: every tool ships a live interactive terminal (<code>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-imhotep">
-        <img src="../assets/tools/imhotep.webp" height="110" alt="Imhotep" /><br />
-        <b>Imhotep</b><br />
-        <sub>Cloud snapshot security assessment — IAM, storage, network, container, secret, and misconfiguration risk on offline snapshots. Live provider collection is refused.</sub><br />
-        <sub><code>qyvora-imhotep</code> ↗</sub>
+        <img src="../assets/tools/imhotep.webp" width="120" alt="Imhotep logo" /><br />
+        <b>Imhotep</b>
       </a>
+      <p>Cloud snapshot security assessment — IAM, storage, network, container, secret, and misconfiguration risk on offline snapshots. Live provider collection is refused.</p>
+      <code>qyvora-imhotep</code>
     </td>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-jabari">
-        <img src="../assets/tools/jabari.webp" height="110" alt="Jabari" /><br />
-        <b>Jabari</b><br />
-        <sub>Android device security assessment CLI — ADB-based posture analysis, rule-driven findings, and offline reports.</sub><br />
-        <sub><code>qyvora-jabari</code> ↗</sub>
+        <img src="../assets/tools/jabari.webp" width="120" alt="Jabari logo" /><br />
+        <b>Jabari</b>
       </a>
+      <p>Android device security assessment CLI — ADB-based posture analysis, rule-driven findings, and offline reports.</p>
+      <code>qyvora-jabari</code>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-amanirenas">
-        <img src="../assets/tools/amanirenas.webp" height="110" alt="Amanirenas" /><br />
-        <b>Amanirenas</b><br />
-        <sub>Mobile app security assessment — offline IPA/profile analysis for metadata, static, configuration, API, and secrets risk. Runtime assessment and live device acquisition are refused honestly.</sub><br />
-        <sub><code>qyvora-amanirenas</code> ↗</sub>
+        <img src="../assets/tools/amanirenas.webp" width="120" alt="Amanirenas logo" /><br />
+        <b>Amanirenas</b>
       </a>
+      <p>Mobile app security assessment — offline IPA/profile analysis for metadata, static, configuration, API, and secrets risk. Runtime assessment and live device acquisition are refused honestly.</p>
+      <code>qyvora-amanirenas</code>
     </td>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-shaka">
-        <img src="../assets/tools/shaka.webp" height="110" alt="Shaka" /><br />
-        <b>Shaka</b><br />
-        <sub>Active Directory security assessment — discovery, enumeration, relationship graphing, posture analysis, and risk scoring.</sub><br />
-        <sub><code>qyvora-shaka</code> ↗</sub>
+        <img src="../assets/tools/shaka.webp" width="120" alt="Shaka logo" /><br />
+        <b>Shaka</b>
       </a>
+      <p>Active Directory security assessment — discovery, enumeration, relationship graphing, posture analysis, and risk scoring.</p>
+      <code>qyvora-shaka</code>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-sundiata">
-        <img src="../assets/tools/sundiata.webp" height="110" alt="Sundiata" /><br />
-        <b>Sundiata</b><br />
-        <sub>Identity directory security assessment — discovery, enumeration, authentication & MFA posture, credential exposure, privilege mapping, and identity attack paths. Credentials are redacted and never stored.</sub><br />
-        <sub><code>qyvora-sundiata</code> ↗</sub>
+        <img src="../assets/tools/sundiata.webp" width="120" alt="Sundiata logo" /><br />
+        <b>Sundiata</b>
       </a>
+      <p>Identity directory security assessment — discovery, enumeration, authentication & MFA posture, credential exposure, privilege mapping, and identity attack paths. Credentials are redacted and never stored.</p>
+      <code>qyvora-sundiata</code>
     </td>
     <td></td>
   </tr>
@@ -157,11 +157,11 @@ A shared security platform: every tool ships a live interactive terminal (<code>
   <tr>
     <td align="center">
       <a href="https://github.com/QYVORA/qyvora-timbuktu">
-        <img src="../assets/tools/timbuktu.webp" height="110" alt="Timbuktu" /><br />
-        <b>Timbuktu</b><br />
-        <sub>Digital forensics investigation — evidence integrity, artifact, filesystem, memory, timeline, log, and indicator analysis on offline case files.</sub><br />
-        <sub><code>qyvora-timbuktu</code> ↗</sub>
+        <img src="../assets/tools/timbuktu.webp" width="120" alt="Timbuktu logo" /><br />
+        <b>Timbuktu</b>
       </a>
+      <p>Digital forensics investigation — evidence integrity, artifact, filesystem, memory, timeline, log, and indicator analysis on offline case files.</p>
+      <code>qyvora-timbuktu</code>
     </td>
     <td></td>
   </tr>
